@@ -15,7 +15,7 @@ namespace ConsoleRunner
         protected override async Task ExecuteAsync(OleMenuCmdEventArgs e)
         {
             SolutionItem item = await VS.Solutions.GetActiveItemAsync();
-            string filePath = item?.FullPath;
+            var filePath = item?.FullPath;
 
             if (string.IsNullOrEmpty(filePath) || !File.Exists(filePath))
             {
@@ -23,8 +23,8 @@ namespace ConsoleRunner
                 return;
             }
 
-            string extension = Path.GetExtension(filePath).ToLowerInvariant();
-            string workingDir = Path.GetDirectoryName(filePath);
+            var extension = Path.GetExtension(filePath).ToLowerInvariant();
+            var workingDir = Path.GetDirectoryName(filePath);
 
             ProcessStartInfo psi = extension switch
             {

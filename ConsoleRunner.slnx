@@ -7,5 +7,7 @@
   <Project Path="src/ConsoleRunner.csproj" Id="7118a8b5-082a-4ae7-9d0a-476917e5b899">
     <Platform Solution="*|arm64" Project="arm64" />
     <Platform Solution="*|x86" Project="x86" />
+    <Deploy Solution="Debug|Any CPU" />
   </Project>
 </Solution>
+
