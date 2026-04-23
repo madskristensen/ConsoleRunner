@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
   <Metadata>
-    <Identity Id="CodeRunner.c4709ab7-dc50-46f9-9e08-e4a498535ad8" Version="1.0.900" Language="en-US" Publisher="Mads Kristensen" />
+    <Identity Id="CodeRunner.c4709ab7-dc50-46f9-9e08-e4a498535ad8" Version="1.0.901" Language="en-US" Publisher="Mads Kristensen" />
     <DisplayName>Console Runner</DisplayName>
     <Description>Execute batch files, PowerShell scripts, and executables directly from Solution Explorer with a single right-click.</Description>
     <License>Resources\LICENSE.txt</License>

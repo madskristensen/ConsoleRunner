@@ -4,7 +4,7 @@
 //     Available from https://marketplace.visualstudio.com/items?itemName=MadsKristensen.VsixSynchronizer64
 // </auto-generated>
 // ------------------------------------------------------------------------------
-namespace CodeRunner
+namespace ConsoleRunner
 {
     internal sealed partial class Vsix
     {
@@ -12,7 +12,7 @@ namespace CodeRunner
         public const string Name = "Console Runner";
         public const string Description = @"Execute batch files, PowerShell scripts, and executables directly from Solution Explorer with a single right-click.";
         public const string Language = "en-US";
-        public const string Version = "1.0.900";
+        public const string Version = "1.0.901";
         public const string Author = "Mads Kristensen";
         public const string Tags = "";
         public const bool IsPreview = false;

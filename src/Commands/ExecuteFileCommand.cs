@@ -1,7 +1,7 @@
 using System.Diagnostics;
 using System.IO;
 
-namespace CodeRunner
+namespace ConsoleRunner
 {
     [Command(PackageIds.ExecuteFile)]
     internal sealed class ExecuteFileCommand : BaseCommand<ExecuteFileCommand>

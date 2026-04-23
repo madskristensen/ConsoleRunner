@@ -1,7 +1,6 @@
-﻿using CodeRunner;
-
-using System.Reflection;
+﻿using System.Reflection;
 using System.Runtime.InteropServices;
+using ConsoleRunner;
 
 [assembly: AssemblyTitle(Vsix.Name)]
 [assembly: AssemblyDescription(Vsix.Description)]
