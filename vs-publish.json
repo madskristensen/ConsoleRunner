@@ -3,7 +3,7 @@
   "categories": [ "coding" ],
   "identity": {
     "internalName": "ConsoleRunner",
-    "tags": [ "script", "execute", "run", "batch", "powershell", "cmd", "exe", "automation", "console" ]
+    "tags": [ "script", "execute", "run", "batch" ]
   },
   "overview": "README.md",
   "publisher": "MadsKristensen",
